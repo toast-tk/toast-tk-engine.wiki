@@ -1,5 +1,6 @@
 Welcome to the Toast-tk Engine wiki! Here are some resources to help you get started.
-README please read this first.
+
+[README](https://github.com/synaptix-labs/toast-tk-engine/blob/master/README.md) please read this first.
 
 # Usage
 
