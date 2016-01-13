@@ -25,7 +25,26 @@ An Action annotation is composed of the following parameters:
 
 ## Add an Action Item to an Action
 
-The "sentence template" can be enriched with parameters.
-Within the "sentence template", the parameters are called "Action Items". 
+The "sentence template" can be enriched with parameters.  
+Within the "sentence template", the parameters are called "Action Items".  
+
+For the time being, the framework supports following action items:
+```
+| category | kind | description |
+| value | string | A string value |
+| value | xml | An XML value to serialize as a Java Bean |
+| value | json | A JSON value to serialize as a Java Bean |
+| value | web | A Web Repository Element to serialize as a WebAutoElement Bean  |
+```
+
+The syntax used to include an action item in a "sentence template" is: {{name?|**category**|kind?}}  
+The name and kind part are optionnal since {{value}} is considered by default as a 'string'.
+
+Example of Action including a two action items:
+```
+@Action(action="Verify that {{value:string}} is equal to {{value}}"
+```
+In this example, we are declaring an action with a sentence template "Verify that.." containing 2 action items of string kind.
+
 
 ## Existing actions
