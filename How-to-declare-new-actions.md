@@ -40,11 +40,18 @@ For the time being, the framework supports following action items:
 The syntax used to include an action item in a "sentence template" is: {{name?|**category**|kind?}}  
 The name and kind part are optionnal since {{value}} is considered by default as a 'string'.
 
-Example of Action including a two action items:
+Example of an action including two action items:
 ```
 @Action(action="Verify that {{value:string}} is equal to {{value}}"
 ```
-In this example, we are declaring an action with a sentence template "Verify that.." containing 2 action items of string kind.
+In this example, we are declaring an action with "Verify that.." as sentence template. The sentence contains 2 action items of kind "string". Hence the signature method would be:
+```
+@Action(action="Verify that {{value:string}} is equal to {{value}}"
+**public TestResult verify(String value1, String value2)**
+...
+```
 
-
-## Existing actions
+Here after an example of sentence that will be matched against this action method:  
+`Verify that *cheese* is equal to *beacon*`
+The verify method will be passed `value1 = "cheese"` and `value2 = "beacon"`.   
+This method is expected to return a TestResult object containing the assertion result.
