@@ -24,5 +24,5 @@ This part explain how to integrate toast in an existing project.
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
-3) Create a scenario: [<<wiki page>>](https://github.com/synaptix-labs/toast-tk-engine/wiki/how-to-create-a-scenario)
-4) Create required ActionAdapters and Actions: [<<<wiki page>>](https://github.com/synaptix-labs/toast-tk-engine/wiki/how-to-declare-new-actions)
+3) Create a scenario: [wiki page](https://github.com/synaptix-labs/toast-tk-engine/wiki/how-to-create-a-scenario)
+4) Create required ActionAdapters and Actions: [wiki page](https://github.com/synaptix-labs/toast-tk-engine/wiki/how-to-declare-new-actions)
