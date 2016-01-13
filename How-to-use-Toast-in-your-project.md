@@ -4,7 +4,7 @@ Toast comes with a set of examples that you can find in the [Example Project Hom
 
 # Integrate Toast in a Maven Project
 
-This part explain how to integrate toast in an existing project.
+This part explains how to integrate toast in an existing project.
 
 1) Toast is built with `Java8`. It's the JDK required in the target project.  
 2) Update the project `pom.xml` with the repository and the toast runtime depedency:
