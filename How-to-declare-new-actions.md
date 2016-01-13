@@ -46,7 +46,7 @@ Example of an action including two action items:
 ```
 In this example, we are declaring an action with "Verify that.." as sentence template. The sentence contains 2 action items of kind "string". Hence the signature method would be:
 ```
-@Action(action="Verify that {{value:string}} is equal to {{value}}"
+@Action(action="Verify that {{value:string}} is equal to {{value}}", description="Match two string values")
 **public TestResult verify(String value1, String value2)**
 ...
 ```
