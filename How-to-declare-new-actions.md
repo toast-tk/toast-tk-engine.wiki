@@ -34,7 +34,8 @@ For the time being, the framework supports following action items:
 | value | string | A string value |
 | value | xml | An XML value to serialize as a Java Bean |
 | value | json | A JSON value to serialize as a Java Bean |
-| value | web | A Web Repository Element to serialize as a WebAutoElement Bean  |
+| component | web | A Web Repository Element to serialize as a WebAutoElement Bean  |
+| component | swing| A SwingRepository Element to serialize as a SwingAutoElement Bean  |
 ```
 
 The syntax used to include an action item in a "sentence template" is: {{name?|**category**|kind?}}  
