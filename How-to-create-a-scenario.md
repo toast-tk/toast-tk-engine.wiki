@@ -27,8 +27,9 @@ See the actions part to know more about the sentences that can be used to write 
 
 ## Scenario types
 
-Service scenarios can be used for backend testing, database checks, REST services testing…
-Web scenarios can be used for web page testing
+*Service scenarios*: used for backend testing, database checks, REST services testing…
+
+*Web scenarios*: used for web page testing
 
 # Variables
 
