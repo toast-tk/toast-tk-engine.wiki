@@ -8,7 +8,7 @@ A campaign is a set of scripts.
 ...
 ```
 
-Here below is an example of campaign named `TNR CAMPAIGN V1` with 2 scripts.
+Here below is an example of a campaign named `TNR CAMPAIGN V1` with 2 scripts.
 ```
 || campaign || TNR CAMPAIGN V1 ||
 | Dupliquer les flux de reference | ../pilote/xml.integration.script |
