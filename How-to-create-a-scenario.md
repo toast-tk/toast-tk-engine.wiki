@@ -10,7 +10,7 @@ A scenario is defined by a default type and a set of steps (@Actions)
 |{{action(n)}}|
 ```
 
-Following example illustrates a scenario of type 'web' with 2 action steps.
+The following example illustrates a scenario of type 'web' with 2 action steps.
 ```
 || scenario || web ||
 |Open browser at *http://www.google.com*|
