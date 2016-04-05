@@ -1,7 +1,7 @@
 # Create a test suite
 A test suite is a plain text file, describing one or more test campaigns.
 
-A campaign is a set a scripts.
+A campaign is a set of scripts.
 ```
 || **campaign** || {{name}} ||
 |{{script name(1)}}| {{script relative path}}|
