@@ -16,7 +16,7 @@ This part explains how to integrate toast in an existing project.
 </repository>
 ```
 
-- **Toast Runtime dependency** (Toast is currently in SNAPSHOT Only)
+- **Toast Runtime dependency**
 ```
 <dependency>
   <groupId>com.synaptix.toast</groupId>
