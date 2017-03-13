@@ -8,20 +8,13 @@ This part explains how to integrate toast in an existing project.
 
 1) Toast is built with `Java8`. It's the JDK required in the target project.  
 2) Update the project `pom.xml` with the repository and the toast runtime depedency:
-- **TalanLabs Release repository**
-```
-<repository>
-  <id>talanlabs-releases-repository</id>
-  <url>http://nexus.talanlabs.com/content/repositories/releases/</url>
-</repository>
-```
 
 - **Toast Runtime dependency**
 ```
 <dependency>
-  <groupId>com.synaptix.toast</groupId>
+  <groupId>io.toast-tk</groupId>
   <artifactId>toast-tk-runtime</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.4</version>
 </dependency>
 ```
 3) Create a scenario: [wiki page](https://github.com/synaptix-labs/toast-tk-engine/wiki/how-to-create-a-scenario)  
