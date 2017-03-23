@@ -8,4 +8,4 @@ The scenario a set of page objects that describe the objects that we wish to int
 
 ## Web Scenario Steps
 
-###List of pre-defined actions
+### List of pre-defined actions
