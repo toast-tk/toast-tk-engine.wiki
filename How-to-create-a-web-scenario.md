@@ -9,3 +9,7 @@ The scenario a set of page objects that describe the objects that we wish to int
 ## Web Scenario Steps
 
 ### List of pre-defined actions
+
+* Open browser at *url* : Opens a brower at provided url
+* Type *value* in *pageobject.element* : Types some value into referenced page ui field.
+* Click on *pageobject.element* : Click on referenced page ui element.
